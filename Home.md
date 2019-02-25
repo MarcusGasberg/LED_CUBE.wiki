@@ -9,4 +9,4 @@ Project contains a program for controlling a 8x8x8 Atmega2560 microcontroller wi
 ..* Rain Animation
 ..* Wall Bounce Animation
 
-![4x4x4 LED Cube](https://imgur.com/4padgi4)
+![4x4x4 LED Cube](https://i.imgur.com/PL1hL7J.mp4))
